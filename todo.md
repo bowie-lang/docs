@@ -2,7 +2,7 @@
 
 - [ ] STD Lib
 
-- [ ] Package manager
+- [X] Package manager
 
   Bowie's own package manager.
 
